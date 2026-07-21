@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DxSTech Edu SaaS Platform</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- SheetJS -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    /* Scrollbar stylings */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col md:flex-row pb-16 md:pb-0">
+
+  <!-- Sidebar (Desktop only) -->
+  <aside class="hidden md:flex flex-col w-64 bg-white border-r border-slate-200 shrink-0 h-screen sticky top-0">
+    <div class="p-6 border-b border-slate-100 flex items-center gap-3">
+      <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center text-white">
+        <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+      </div>
+      <div>
+        <h1 class="font-bold text-slate-900 leading-tight">DxSTech Edu</h1>
+        <span class="text-xs text-slate-400 font-medium">SaaS Platform</span>
+      </div>
+    </div>
+    
+    <nav class="flex-1 p-4 space-y-1.5">
+      <a href="#certificates" data-route="certificates" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 hover:text-indigo-600 transition-all font-medium text-sm">
+        <i data-lucide="award" class="w-5 h-5"></i>
+        Certificados
+      </a>
+      <a href="#quizzes" data-route="quizzes" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 hover:text-indigo-600 transition-all font-medium text-sm">
+        <i data-lucide="brain" class="w-5 h-5"></i>
+        AI Quizzes
+      </a>
+      <a href="#whatsapp" data-route="whatsapp" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 hover:text-indigo-600 transition-all font-medium text-sm">
+        <i data-lucide="message-square" class="w-5 h-5"></i>
+        WhatsApp Bot
+      </a>
+      <a href="#settings" data-route="settings" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 hover:text-indigo-600 transition-all font-medium text-sm">
+        <i data-lucide="settings" class="w-5 h-5"></i>
+        Configuración
+      </a>
+    </nav>
+    
+    <div class="p-4 border-t border-slate-100">
+      <div class="flex items-center gap-3 p-2 rounded-xl bg-slate-50">
+        <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-700 text-sm">
+          A
+        </div>
+        <div class="overflow-hidden">
+          <p class="text-xs font-semibold text-slate-700 truncate">Administrador</p>
+          <p class="text-[10px] text-slate-400 truncate">edu@dxstech.com</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Bottom Tab Bar (Mobile only) -->
+  <nav class="md:hidden glass-nav border-t border-slate-200 fixed bottom-0 left-0 right-0 h-16 z-50 flex items-center justify-around px-4">
+    <a href="#certificates" data-route="certificates" class="nav-item-mobile flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-indigo-600 transition-all">
+      <i data-lucide="award" class="w-5 h-5"></i>
+      <span class="text-[10px] font-medium">Certificados</span>
+    </a>
+    <a href="#quizzes" data-route="quizzes" class="nav-item-mobile flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-indigo-600 transition-all">
+      <i data-lucide="brain" class="w-5 h-5"></i>
+      <span class="text-[10px] font-medium">Quizzes</span>
+    </a>
+    <a href="#whatsapp" data-route="whatsapp" class="nav-item-mobile flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-indigo-600 transition-all">
+      <i data-lucide="message-square" class="w-5 h-5"></i>
+      <span class="text-[10px] font-medium">WhatsApp</span>
+    </a>
+    <a href="#settings" data-route="settings" class="nav-item-mobile flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-indigo-600 transition-all">
+      <i data-lucide="settings" class="w-5 h-5"></i>
+      <span class="text-[10px] font-medium">Ajustes</span>
+    </a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 flex flex-col min-w-0 bg-slate-50">
+    <header class="h-16 border-b border-slate-200 bg-white flex items-center justify-between px-6 md:px-8 sticky top-0 z-40">
+      <h2 id="view-title" class="font-bold text-slate-800 text-lg">DxSTech Edu</h2>
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">
+          Activo
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div id="app" class="flex-1 p-6 md:p-8 overflow-y-auto max-w-7xl mx-auto w-full">
+      <!-- SPA Content injected here -->
+    </div>
+  </main>
+
+  <!-- Toasts Container -->
+  <div id="toasts-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- Global Modal Wrapper -->
+  <div id="global-modal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/40 backdrop-blur-md hidden transition-all duration-300">
+    <div class="bg-white rounded-2xl max-w-md w-full border border-slate-100 shadow-xl overflow-hidden transform scale-95 transition-transform duration-300" id="global-modal-content">
+      <!-- Modal contents injected here -->
+    </div>
+  </div>
+
+  <!-- Views & App Logic Scripts -->
+  <script src="/js/views/CertGenerator.js"></script>
+  <script src="/js/views/QuizBuilder.js"></script>
+  <script src="/js/views/WhatsAppBot.js"></script>
+  <script src="/js/views/Settings.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

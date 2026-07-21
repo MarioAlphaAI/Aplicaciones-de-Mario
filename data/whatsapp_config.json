@@ -1,0 +1,7 @@
+{
+  "apiKey": "YOUR_API_KEY_HERE",
+  "kb": "cursos",
+  "respondGroups": false,
+  "respondChannels": false,
+  "strictMode": true
+}

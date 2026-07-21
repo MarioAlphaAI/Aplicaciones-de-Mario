@@ -1,0 +1,161 @@
+{
+  "quizzes": [
+    {
+      "id": "1784596327825",
+      "title": "FINANZAS INTERMEDIO",
+      "createdAt": "2026-07-21T01:12:07.825Z",
+      "questions": [
+        {
+          "question": "¿Qué ratio financiero mide la capacidad de una empresa para cubrir sus deudas a corto plazo con sus activos más líquidos?",
+          "options": [
+            "Ratio de liquidez inmediata",
+            "Ratio de endeudamiento",
+            "ROE",
+            "Margen neto"
+          ],
+          "correctAnswer": "Ratio de liquidez inmediata"
+        },
+        {
+          "question": "¿Qué representa el WACC (Weighted Average Cost of Capital) en la valoración de empresas?",
+          "options": [
+            "El valor total de los activos",
+            "El costo promedio ponderado del capital",
+            "La tasa de inflación anual",
+            "El beneficio después de impuestos"
+          ],
+          "correctAnswer": "El costo promedio ponderado del capital"
+        },
+        {
+          "question": "¿Cuál es la principal diferencia entre el flujo de caja operativo y el beneficio neto contable?",
+          "options": [
+            "El pago de impuestos",
+            "El devengo de gastos e ingresos no monetarios",
+            "La emisión de acciones",
+            "El pago de dividendos"
+          ],
+          "correctAnswer": "El devengo de gastos e ingresos no monetarios"
+        },
+        {
+          "question": "¿Qué indica un ratio de solvencia inferior a 1?",
+          "options": [
+            "Que la empresa tiene exceso de liquidez",
+            "Que los activos son menores que los pasivos",
+            "Que la empresa no tiene deudas",
+            "Que el beneficio es mayor que las ventas"
+          ],
+          "correctAnswer": "Que los activos son menores que los pasivos"
+        },
+        {
+          "question": "¿Qué significa que el Valor Actual Neto (VAN) de un proyecto sea positivo?",
+          "options": [
+            "El proyecto genera pérdidas",
+            "El proyecto es rentable y añade valor",
+            "El proyecto tiene un riesgo nulo",
+            "El proyecto debe ser rechazado"
+          ],
+          "correctAnswer": "El proyecto es rentable y añade valor"
+        },
+        {
+          "question": "¿Qué mide el ratio ROE (Return on Equity)?",
+          "options": [
+            "La rentabilidad sobre los fondos propios",
+            "La rotación de inventarios",
+            "El costo de la deuda financiera",
+            "El margen operativo"
+          ],
+          "correctAnswer": "La rentabilidad sobre los fondos propios"
+        },
+        {
+          "question": "¿Cómo se calcula el EBITDA?",
+          "options": [
+            "Ventas menos impuestos",
+            "Beneficio antes de intereses, impuestos, depreciaciones y amortizaciones",
+            "Activo total menos pasivo total",
+            "Ingresos financieros menos gastos financieros"
+          ],
+          "correctAnswer": "Beneficio antes de intereses, impuestos, depreciaciones y amortizaciones"
+        },
+        {
+          "question": "¿Qué es el apalancamiento financiero?",
+          "options": [
+            "El uso de deuda para financiar activos",
+            "El ahorro de costos operativos",
+            "La venta de acciones propias",
+            "La reducción de impuestos"
+          ],
+          "correctAnswer": "El uso de deuda para financiar activos"
+        },
+        {
+          "question": "¿Cuál es el objetivo principal del análisis de sensibilidad en proyectos de inversión?",
+          "options": [
+            "Eliminar el riesgo totalmente",
+            "Evaluar cómo cambian los resultados ante variaciones de variables clave",
+            "Aumentar los ingresos de la empresa",
+            "Reducir la carga fiscal"
+          ],
+          "correctAnswer": "Evaluar cómo cambian los resultados ante variaciones de variables clave"
+        },
+        {
+          "question": "¿Qué define el 'punto de equilibrio' o 'break-even point'?",
+          "options": [
+            "Donde los ingresos igualan a los costos totales",
+            "Donde la empresa alcanza su máximo beneficio",
+            "Donde la deuda es igual al capital",
+            "Donde no hay inventario"
+          ],
+          "correctAnswer": "Donde los ingresos igualan a los costos totales"
+        },
+        {
+          "question": "¿Qué mide la Tasa Interna de Retorno (TIR)?",
+          "options": [
+            "La rentabilidad anualizada de una inversión",
+            "El tiempo necesario para recuperar el capital",
+            "El valor de mercado de las acciones",
+            "El costo de la deuda bancaria"
+          ],
+          "correctAnswer": "La rentabilidad anualizada de una inversión"
+        },
+        {
+          "question": "¿Qué es el fondo de maniobra?",
+          "options": [
+            "La diferencia entre activo corriente y pasivo corriente",
+            "El beneficio acumulado de la empresa",
+            "El valor de las máquinas de la fábrica",
+            "La cantidad de efectivo en caja"
+          ],
+          "correctAnswer": "La diferencia entre activo corriente y pasivo corriente"
+        },
+        {
+          "question": "¿Qué tipo de costo es aquel que no varía con el nivel de producción?",
+          "options": [
+            "Costo variable",
+            "Costo fijo",
+            "Costo marginal",
+            "Costo directo"
+          ],
+          "correctAnswer": "Costo fijo"
+        },
+        {
+          "question": "¿Qué indica un ratio de rotación de inventarios muy elevado?",
+          "options": [
+            "Que la empresa tiene exceso de stock",
+            "Que el producto se vende rápidamente",
+            "Que el costo de almacenamiento es alto",
+            "Que las ventas han disminuido"
+          ],
+          "correctAnswer": "Que el producto se vende rápidamente"
+        },
+        {
+          "question": "¿Qué es el CAPM (Capital Asset Pricing Model) utilizado para calcular?",
+          "options": [
+            "El costo del capital propio",
+            "El valor de los activos fijos",
+            "La depreciación de equipos",
+            "El presupuesto de marketing"
+          ],
+          "correctAnswer": "El costo del capital propio"
+        }
+      ]
+    }
+  ]
+}
